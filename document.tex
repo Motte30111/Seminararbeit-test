@@ -1,0 +1,150 @@
+%-----------------------------------------
+% Hauptdokument
+%-----------------------------------------
+\documentclass[12pt,a4paper]{article}
+
+%-----------------------------------------
+% Pakete für Layout, Sprache und Formatierung
+%-----------------------------------------
+\usepackage[ngerman]{babel}        % Deutsche Sprache (Silbentrennung, Übersetzungen)
+\usepackage[utf8]{inputenc}        % UTF-8 Kodierung (Umlaute direkt nutzbar)
+\usepackage[T1]{fontenc}           % Korrekte Trennung und Ausgabe von Umlauten
+\usepackage{setspace}              % Zeilenabstand
+\usepackage[a4paper, left=3cm, right=4cm, top=2.5cm, bottom=2.5cm]{geometry} % Seitenränder
+\usepackage{fancyhdr}              % Kopf- und Fußzeilen
+\usepackage{titlesec}              % Kontrolle über Überschriften
+\usepackage{lmodern}               % Moderne Schrift (Latin Modern)
+\usepackage[hidelinks]{hyperref}             % Hyperlinks und klickbare Verzeichnisse
+\usepackage{tocloft}               % Kontrolle über Inhaltsverzeichnis
+\usepackage[hidelinks]{hyperref}
+
+%-----------------------------------------
+% Grundeinstellungen
+%-----------------------------------------
+\onehalfspacing                   % Zeilenabstand: 1.5
+\sloppy                           % Verhindert zu große Wortabstände im Blocksatz
+\pagestyle{fancy}                 % Aktiviert fancyhdr
+
+%-----------------------------------------
+% Kopf- und Fußzeilen einstellen
+%-----------------------------------------
+\fancyhf{}                        % Leert alle Kopf-/Fußzeilen
+\fancyfoot[C]{\thepage}           % Seitennummerierung unten mittig
+\renewcommand{\headrulewidth}{0pt} % Keine Kopfzeilenlinie
+\renewcommand{\footrulewidth}{0pt} % Keine Fußzeilenlinie
+
+%-----------------------------------------
+% Titelseite konfigurieren
+%-----------------------------------------
+\title{\vspace{4cm}\textbf{\Huge Seminararbeit}\\[1cm]
+	\Large Ist KI in Videospielen die Zukunft?}
+\author{\textbf{Autor:} Moritz Lamprecht\\[0.2cm]
+	\textbf{Fach:} Informatik\\[0.2cm]
+	\textbf{Schuljahr:} 2025/26\\[0.2cm]
+	\textbf{Lehrkraft:} Herr Freyberg\\[0.2cm]
+	\textbf{Datum:} 4. November 2025}
+\date{} % Datum ist im Authorblock enthalten
+
+%-----------------------------------------
+% Dokumentbeginn
+%-----------------------------------------
+\begin{document}
+	
+	%--- Titelseite ---
+	\pagenumbering{gobble} % Keine Seitenzahlen auf Titelseite
+	\maketitle
+	\thispagestyle{empty}
+	\newpage
+	
+	%--- Inhaltsverzeichnis auf Seite 2 ---
+	\pagenumbering{arabic} % Startet Nummerierung ab hier
+	\setcounter{page}{2}   % Setzt Seitenzahl auf 2
+	\tableofcontents
+	\newpage
+	
+	%-----------------------------------------
+	% Hauptteil (Beispiel)
+	%-----------------------------------------
+	\section{Einleitung}
+	KI ist zu einem fast konstanten Thema unserer Gesellschaft in den letzten Jahren geworden. Der Fortschritt wird gefühlt immer schneller. Selten vergeht viel Zeit zwischen Berichten von neuen Entwicklung im Thema KI. Generative KIs wie OpanAIs ChatGPT oder Googles Gemini unterstützen viele bei banaleren Aufgaben, wie dem Schreiben von E-Mails.
+	\\
+	In der Informatikindustrie ist die Thematik noch relevanter. Bei dem Versuch Kosten zu sparen oder Neuerungen zu schaffen nutzen einige Firmen schon jetzt vermehrt KI. So haben EA und Capcom angekündigt, dass sie in Zukunft mehr auf KI setzen wollen und Amazon hat bereits Mitarbeiter des „Amazon Web Services“ gefeuert und mit KI „ersetzt“.
+	\\
+	KI ist auch auf dem Weg andere Anwendungen in der Videospielindustrie zu finden. So hat Nvidia angekündigt, dass sie mit den Entwicklern des MMORPGs MIR5 zusammenarbeiten um den KI-gestützten Boss Asterion zu entwickeln. Dieser soll in der Lage sein die Ausrüstung und Spielweisen der Spieler zu analysieren und danach dann unterschiedlich zu kämpfen und dazuzulernen. Dies soll den Kampf spannender und schwerer machen, indem die Muster des Bosses nicht immer gleich ist und die Strategien der Spieler immer wieder angepasst werden müssen.
+	\\
+	So ist in der Videospielbranche das Thema KI allgegenwärtig, entweder weil an KI gearbeitet wird, weil KI die Arbeit unterstützt oder weil der Arbeitgeber Arbeitsplätze kürzen will.
+	\\
+	So habe ich mir die Frage gestellt, wie sieht die Zukunft der Videospielbranche mit KI aus?
+	
+	\section{KI?}
+	\subsection{Was ist KI?}
+	KI fungiert eher als sehr weiter Oberbegriff, als eine genaue Definition für eine klare Sache. 
+	\\
+	Nach Wikipedia ist KI ein Programm, welches Information selektiv analysieren kann, daraus eine Gewichtete Entscheidung treffen kann um mit höchstmöglicher Wahrscheinlichkeit ein Ziel zu erreichen [WikipediaKI]. Die so ziemlich größte Unterkategorie ist dabei das maschinelle Lernen. 
+	\
+	\subsection{Was ist KI?}
+	Von den vielen Programmen und Funktionen die unter den Begriff KI fallen und den vielen Anwendungsmöglichkeiten dieser möchte ich mich auf zwei in dieser Arbeit beschränken. 
+	\\
+	Die erste Facette, die auch der Fokus dieser Arbeit ist, sind lernende Gegner. Also das Konzept KI zu nutzen um Gegner und vor allem Bosse abwechslungsreicher und schwerer zu machen.
+	\\
+	Der andere Aspekt den ich betrachten will, ist wie fähig aktuelle generative KI in der Lage ist die Programmierung übernehmen oder unterstützen kann. 
+	\section{Gegner in Videospielen}
+	Die meisten Gegner in Videospielen haben drei Elemente, welche die Wahrnehmung des Spielers über den Gegner und den Kampf am meisten prägen: die Bewegungen, die Angriffe und das Aussehen. Eigenschaften wie Leben oder andere Werte tragen zwar auch zum Bild des Gegners bei, jedoch sind sie meist eher im Hintergrund. Das Aussehen sorgt für den Wiedererkennbarkeit und die Verständlichkeit des Gegners. Die Angriffe schließen sich dort direkt an. Angriffe sind häufig ein großer Teil der Taten und des Aussehens von Gegnern in Spielen, sie sind das, auf das der Spieler am meisten achten muss um nicht zu sterben. Die Bewegung, oder das fehlen dieser, ermöglicht dann erst die wirkliche Umsetzung als Gefahr und verleiht dem Ganzen eine Sinnhaftigkeit. Wenn diese drei Elemente nicht zusammen sinnvoll sind, wirkt der ganze Gegner unstimmig. 
+	\\
+	Das gilt für den einfachsten Kanonenfutter-Gegner, für den allgemeinen Zombie und auch für jeden Boss. Es gilt für Kampfspiele, für aktionsgeladene Jagtspiele oder komplexe Strategiespiele.
+	\\
+	Was wäre ein Minecraft-Zombie ohne die Möglichkeit den Spieler zu finden und zu diesem zu gelangen oder Messmer aus Elden Ring ohne seine Vielzahl an verschiedenen Angriffsmustern und möglichen Kombinationen.
+	\subsection{Einfache Gegner}
+	Einfache Gegner in Spielen haben selten mehr als eine Hand voll Angriffe und Bewegungsmuster. Sie folgen meist einem recht klaren Archetypen. Der Nahkämpfer nimmt den direkten Weg zum Spieler und greift an sobald der Spieler in Reichweite ist, der Fernkämpfer bleibt auf einer idealen Distanz, sucht Schutz und schießt im richtigen Moment und der Assassine schleicht sich im toten Winkel von Versteck zu Versteck. Die Archetypen sind viele und verschieden und nicht jeder Gegner folgt ihnen genau. Die Archetypen beeinflussen mit welchen Mustern sich Gegner bewegen, doch wie wählen sie den Angriff oder finden den Weg zum Spieler?
+	\subsubsection{Angriffe}
+	Sind mehrere Arten von Angriffen verfügbar ist der einfachste Weg einen Angriff zu wählen der Zufall.
+	\\
+	Eine ebenfalls häufige und etwas intelligenter wirkende Methode ist, den Zufall zu reduzieren. Eine sehr häufige und effiziente Version ist es, die Menge an möglichen Angriffen zu reduzieren, indem an jedem Angriff gewisse Parameter
+	\subsubsection{Bewegung}
+	Der einfachste Weg für einen Gegner ist einfach sich auf geradem Weg zum Spieler zu bewegen. Klassisch wird dafür einfach die Differenzen der Positionen von Spieler und Gegner berechnet und der Gegner bewegt sich dann immer wieder einen Bruchteil dieser Strecke. Dieser Prozess ist jedoch nur gut umsetzbar, wenn die Umgebung einfach ist. Gibt es mehrere Hindernisse oder ist die Umgebung sogar ein Labyrinth und der Gegner müsste, um den Spieler zu erreichen, rückwärts laufen ist dieser Ansatz eher suboptimal.
+	\subsection{Klassische Bosse}
+	
+	\subsection{Lernende Gegner}
+	
+	\section{Das Konzept meines Spiels}
+	Das Spiel selber ist ein wiederholender Bosskampf auf einer limitierten Fläche ohne weitere  Hindernisse. Spieler und Gegner sind Magier welche einen sehr ähnlichens Aussehen haben. Um die Unterscheidung sicherzustellen sind Spieler und Gegner farblich  verschieden und entlang der y-Achse rotiert. Dem Spieler und dem Boss stehen die gleichen 6 Zauber zur Verfügung. Jeder dieser Zauber ist mit individuellen Abklingzeiten limitiert. Obwohl Spieler und Boss die gleichen grundlegenden Zauber zur Verfügung stehen, unterscheiden sich die gleichen Zauber in Abklingzeit, Schaden, Verzögerung und Größe geringfügig.
+	\subsection{Die Zauber}
+	Die Zauber, die Spieler und Boss zur Verfügung stehen, sind eine Mischung verschiedener Angriffszaubern und Zaubern, die Sie unterscheiden sich in Distanz, Wirkdauer, Abklingzeit, Schaden und Form.
+	\\
+	Der „Feuerball“-Zauber ist ein einfaches Projektil welches sich vom Spieler zur Position des Mauszeigers, zum Zeitpunkt des Auslösens, in einer geraden Linie bewegt.
+	\\
+	Ebenfalls als Projektil, jedoch den Gegner langsam verfolgend, kann der „Leere“-Zauber gewirkt werden.
+	\\
+	Der „Blitzschlag“-Zauber erzeugt, nach einer gewissen Verzögerung, kurz ein kleines, Schaden verursachendes Feld an der Position des Mauszeigers.
+	\\
+	Als Nahkampfzauber dient der „Rankenschlag“-Zauber. Dabei schlägt eine Ranke auf kurzer Distanz in einem Bogen ca 180° vor dem Zauberer und verursacht hohen Schaden.
+	\\
+	Als Statuszauber dient der „Eisfeld“-Zauber. Dieser erzeugt eine Fläche, in welcher die Bewegung jeglicher Entitäten sich mit verringerter Geschwindigkeit bewegen.
+	\\
+	Der „Windsprint“-Zauber verleiht dem Zauberer für kurze Zeit stark erhöhtes Lauftempo um besser ausweichen zu können.
+	\section{Die Umsetzung}
+	\subsection{Godot}
+	\subsubsection{Was ist Godot?}
+	Godot ist ein Open-Source Framework zur Entwicklung von Videospielen. Objekte und andere Elemente werden in einer Baumstruktur angelegt. Godot ermöglicht die Entwicklung sowohl zweidimensionaler als auch dreidimensionaler Spiele in der Programm-eigenen Programmiersprache GDScript, aber auch in C\# und C++. Unter der offenen Lizenz gibt es eine große Anzahl an Erweiterung und die Möglichkeit auch andere Programmiersprachen zu nutzen.
+	\subsubsection{Warum benutze ich Godot?}
+	Bei der Umsetzung des Spiels viel meine Wahl auf Godot, da die Godot-eigene Programmiersprache GDScript, auf Grund seiner Ähnlichkeit zu Python, deutlich einfacher zu lernen war als die benötigten Programmiersprache anderer Videospielentwicklungsumgebungen, wie Unity. Da Godot, wie Unity, eine der meistverwendeten Programme ist, um Videospiele zu programmieren und da es sich um ein Open-Source-Programm handelt, ist die Menge an Dokumentationen, Diskussionen und Anleitung sowie deren Qualität sehr groß.
+	\section{Auswertung}
+	\subsection{KI in der Entwicklung}
+	
+	\subsection{KI für Gegner}
+	
+	\subsection{Die Zukunft?}
+	
+	
+	
+	
+	
+	
+	\bibliographystyle{plain}     % Stil: plain, unsrt, alpha, apalike, etc.
+	\bibliography{Libra}      % Name der .bib-Datei (ohne .bib-Endung)
+	
+	
+	
+	
+	
+\end{document}
